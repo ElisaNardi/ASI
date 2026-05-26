@@ -1,0 +1,4 @@
+Objetivo: entender GIT
+Identificador de procesos
+Mapa de procesos
+Descripción del proceso
